@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* 1. Jump menu - fixed on left, spans full height */
+#jumpMenu {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 15%;
+    background-color: goldenrod;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    text-align: center;
+}
+
+#jumpMenu h2 {
+    margin-top: 0;
+    font-size: 1.2em;
+}
+
+#jumpMenu a {
+    display: block;
+    color: blue;
+    margin: 8px 0;
+    text-decoration: none;
+}
+
+#jumpMenu a:hover {
+    text-decoration: underline;
+}
+
+/* 2 & 3. Header - fixed at top, centered in remaining space (not counting jump menu) */
+header {
+    position: fixed;
+    top: 0;
+    left: 15%;
+    right: 0;
+    z-index: 100;
+    text-align: center;
+}
+
+header > p {
+    background-color: red;
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    padding: 10px;
+}
+
+header nav {
+    display: flex;
+    background-color: black;
+    gap: 32px;
+    padding: 0 32px;
+}
+
+header nav button {
+    flex: 1;
+    padding: 12px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+header nav button:hover {
+    background-color: darkblue;
+}
+
+/* Main content area - offset for jump menu and header */
+main {
+    margin-left: 15%;
+    padding-top: 100px;
+}
+
+main > h1 {
+    text-align: center;
+    font-size: 28px;
+    margin: 20px 0;
+}
+
+/* 5 & 6. Articles container - flexbox for responsive reorganization */
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+    justify-content: flex-start;
+}
+
+#container article {
+    width: 300px;
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: white;
+    text-align: justify;
+}
+
+#container article h2 {
+    margin-top: 0;
+}
+
+#container article a {
+    color: blue;
+}
+
+/* 4. Thank you block - fixed bottom-right */
+#thanks {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    background-color: lightblue;
+    color: darkblue;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 20px 30px;
+    margin: 0;
+}
+
+/* Footer styling */
+footer {
+    background-color: maroon;
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
+
+footer address div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
